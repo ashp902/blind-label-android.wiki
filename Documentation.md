@@ -8,36 +8,38 @@ Instruction:
 Download the ZIP file submitted to Canvas (Project 2 → Results).
 The screenshot must show your zip file inside Canvas.
 
-FIGURE 1.1: (Insert your screenshot here)
+<img width="704" height="69" alt="image" src="https://github.com/user-attachments/assets/5e0e59ba-7015-4543-bb63-a5575b250572" />
+
 
 ### Screenshot 1.2 – Unzipped “temp” Directory
 
 Instruction:
 Unzip the file into a folder named temp, then show the directory structure.
 This proves that the app builds from the submitted zip.
-
-FIGURE 1.2: (Insert screenshot of temp folder)
+<img width="717" height="359" alt="image" src="https://github.com/user-attachments/assets/8c14872c-1e67-4bcd-8da8-89d4437f3806" />
 
 ### Screenshot 1.3 – Android Studio Opened with Project
 
 Instruction:
 Open Android Studio → “Open Project” → select the temp directory.
 
-FIGURE 1.3: (Insert screenshot of Android Studio with your project open)
+<img width="3420" height="2224" alt="IMG_8042" src="https://github.com/user-attachments/assets/5908164e-13d5-4533-824f-1fb888e2d485" />
 
 ### Screenshot 1.4 – Running the Application
 
 Instruction:
 Run the project using:
 
-Pixel 6 emulator OR
-
 Your real device (USB debugging enabled)
 
-If additional steps are required (permissions, settings, login), document them.
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/a694f76f-38e2-401a-858b-cfb8ec05daf4" />
 
-FIGURE 1.4: (Insert screenshot of app running)
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/7ac115dd-3bc8-4e78-b179-db25d7a77f7b" />
 
+Results: 
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/6232912e-16fb-430c-9457-bdad47f75873" />
+
+<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/3c68297c-189f-46ea-9635-59e232182e85" />
 ***
 
 # Section 2 – Code Description
