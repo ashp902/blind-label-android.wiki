@@ -42,7 +42,7 @@ To train a model that works in real-world grocery store environments, images wer
 
 These variations ensure robustness against typical scanning challenges.
 
-# 4. Dataset Annotations
+# Dataset Annotations
 
 All label regions were manually annotated using our custom annotation workflow.
 
@@ -57,7 +57,7 @@ Annotation Tools Used:
 * Custom script for sequence labeling
 * Google Sheets for quality verification
 
-# 5. Character Set
+# Character Set
 * our OCR model recognizes:
 * Uppercase letters: A–Z
 * Lowercase letters: a–z
@@ -65,7 +65,7 @@ Annotation Tools Used:
 * Symbols: : , . / ( ) - % * +
 * Whitespace
 
-6. Sample Dataset Images
+Sample Dataset Images
 
 Below are representative examples from our dataset (add images using GitHub drag-and-drop):
 
