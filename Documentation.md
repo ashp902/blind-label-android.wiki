@@ -1,4 +1,4 @@
-## Section 1 – Execution Instructions
+# Section 1 – Execution Instructions
 
 This section explains how to download, unzip, open, build, and run the Android application from the instructor’s Canvas environment.
 
@@ -40,7 +40,7 @@ FIGURE 1.4: (Insert screenshot of app running)
 
 ***
 
-## Section 2 – Code Description
+# Section 2 – Code Description
 
 Below is an overview of your project structure.
 <img width="487" height="432" alt="image" src="https://github.com/user-attachments/assets/29445b3a-e05e-4c79-a77c-5ccdcc7f3282" />
@@ -142,3 +142,58 @@ Declares dependencies:
 *  Top-level Gradle configuration.
 *  proguard-rules.pro
 *  Rules for code shrinking / obfuscation when building a release APK.
+
+# Section 3 – Testing
+
+This section demonstrates the application running on an Android device/emulator.
+Each screenshot corresponds to a required step in the grading rubric.
+
+### Section 3.1 – Starting the Application
+This screenshot must show:
+The installed app icon on the device/emulator
+AND
+The initial launch screen after opening the app
+
+### Section 3.2 – Use Step 1 (Camera + OCR Flow)
+This section documents the core workflow:
+1. Open app
+1. Start scanning
+1. Capture image
+1. processing
+1. Display or speak extracted results
+
+screenshot 3.2a = screen shot of active image in your application
+
+screenshot 3.2b = screen shot showing the results of application running on this image(s)
+
+# Section 4 – Comments
+
+* Camera preview and capture work correctly
+* OCR model loads successfully and runs on-device
+* Extracted text is displayed in a readable, large-font format
+* Text-to-Speech (TTS) reads out ingredients, allergens, and nutrition data
+* Fine-tuned Gemini/Qwen model responds to user questions when connected to the internet
+* Basic navigation between screens is stable
+
+The following issues are known and may be improved in future iterations:
+
+* Highly curved surfaces may distort text and lower model confidence
+* Glare/reflections sometimes lead to partial OCR detection
+* Very small font sizes (<5pt) may be missed even with preprocessing
+* Fine-tuned model requires an internet connection for enhanced Q&A features
+
+Features Not Fully Implemented:
+* Camera overlay bounding box currently static
+* Allergen profile storage not persistent across sessions
+
+Troubleshooting Notes:
+* If the model fails to load, ensure the .tflite file is placed under: app/src/main/ml/ or app/src/main/assets/
+* If CameraX crashes, verify permissions: android.permission.CAMERA
+* If TTS is silent, check device audio and Google Text-to-Speech engine settings
+* If Gemini/Qwen fails to respond, verify internet connection
+
+This app has been tested on Pixel 6 Emulator (API 33) and Realme X2 Pro physical device.
+OCR accuracy improves significantly when the label occupies 60–80% of the frame.
+All core features required by the project rubric are implemented and functional.
+
+# Section 5 – YouTube URL
