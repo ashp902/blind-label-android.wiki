@@ -22,7 +22,7 @@ This proves that the app builds from the submitted zip.
 Instruction:
 Open Android Studio → “Open Project” → select the temp directory.
 
-<img width="1710" height="1112" alt="IMG_1177" src="https://github.com/user-attachments/assets/362d237e-358f-4ce6-909f-52ae234bc24c" />
+<img width="550" height="550" alt="IMG_1177" src="https://github.com/user-attachments/assets/362d237e-358f-4ce6-909f-52ae234bc24c" />
 
 
 ### Screenshot 1.4 – Running the Application
