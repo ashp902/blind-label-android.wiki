@@ -6,7 +6,6 @@ This section explains how to download, unzip, open, build, and run the Android a
 
 Instruction:
 Download the ZIP file submitted to Canvas (Project 2 → Results).
-The screenshot must show your zip file inside Canvas.
 
 <img width="704" height="69" alt="image" src="https://github.com/user-attachments/assets/5e0e59ba-7015-4543-bb63-a5575b250572" />
 
@@ -23,7 +22,7 @@ This proves that the app builds from the submitted zip.
 Instruction:
 Open Android Studio → “Open Project” → select the temp directory.
 
-<img width="3420" height="2224" alt="IMG_8042" src="https://github.com/user-attachments/assets/5908164e-13d5-4533-824f-1fb888e2d485" />
+<img width="342" height="222" alt="IMG_8042" src="https://github.com/user-attachments/assets/5908164e-13d5-4533-824f-1fb888e2d485" />
 
 ### Screenshot 1.4 – Running the Application
 
@@ -32,14 +31,14 @@ Run the project using:
 
 Your real device (USB debugging enabled)
 
-<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/a694f76f-38e2-401a-858b-cfb8ec05daf4" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/a694f76f-38e2-401a-858b-cfb8ec05daf4" />
 
-<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/7ac115dd-3bc8-4e78-b179-db25d7a77f7b" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/7ac115dd-3bc8-4e78-b179-db25d7a77f7b" />
 
 Results: 
-<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/6232912e-16fb-430c-9457-bdad47f75873" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/6232912e-16fb-430c-9457-bdad47f75873" />
 
-<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/3c68297c-189f-46ea-9635-59e232182e85" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/3c68297c-189f-46ea-9635-59e232182e85" />
 ***
 
 # Section 2 – Code Description
